@@ -8,3 +8,6 @@ This is a collection of simple python3
 * modules
 
 This meant to be a collection of utility scripts.
+
+### Modules
+* math
